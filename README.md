@@ -1,4 +1,4 @@
-# 📈 Stock Market Prediction using Machine Learning
+# 📈 Stock-Price-Prediction-LSTM
 
 ## 📌 Project Overview
 This project predicts stock market prices using Machine Learning and Deep Learning techniques.  
